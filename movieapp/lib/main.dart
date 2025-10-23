@@ -1,26 +1,23 @@
 import 'package:flutter/material.dart';
-import 'package:movieapp/Homescreen.dart';
+import 'package:movieapp/screens/splash_screen.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const SavingsApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class SavingsApp extends StatelessWidget {
+  const SavingsApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Movie App',
+      title: 'Banking - Savings & RD',
       theme: ThemeData(
-       
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
         useMaterial3: true,
       ),
-      home: HomeScreenMovie(),
+      home: const SplashScreen(),
     );
   }
 }
